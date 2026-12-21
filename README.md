@@ -2,7 +2,7 @@
 
 ###
 
-<h4 align="left">I'm a DevOps Engineer and a Computer Science graduate from the Faculty of Computers and Informatics, Zagazig University. I work mostly with AWS, Kubernetes, Terraform, Docker, Argo CD and GitHub Actions, and I enjoy building systems that are automated, reliable and easy to scale. I did a DevOps internship at Banque Misr through Sprints. I also love Robotics and Embedded Systems, and I've built a number of hands-on projects where software meets hardware. I'm always learning and happy to take on a new challenge.</h4>
+<h4 align="left">I'm a DevOps Engineer and a Computer Science graduate from the Faculty of Computers and Informatics, Zagazig University. I work mostly with AWS, Kubernetes, Terraform, Docker, Argo CD and GitHub Actions, and I enjoy building systems that are automated, reliable and easy to scale. I did an MLOps internship at Cegedim Egypte and a DevOps internship at Banque Misr through Sprints. I also love Robotics and Embedded Systems, and I've built a number of hands-on projects where software meets hardware. I'm always learning and happy to take on a new challenge.</h4>
 
 ###
 
