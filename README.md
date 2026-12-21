@@ -2,7 +2,7 @@
 
 ###
 
-<h4 align="left">I am an undergraduate student at the Faculty of Computers and Informatics with a strong passion for DevOps principles and practices. My ambition is to become a proficient engineer, specializing in building and scaling resilient, automated systems. Alongside my focus on DevOps, I have a deep enthusiasm for Robotics and Embedded Systems, backed by a portfolio of hands-on projects in these fields. I am constantly striving to expand my skillset and am eager to embrace new challenges that bridge the gap between software and hardware.</h4>
+<h4 align="left">I'm a DevOps Engineer and a Computer Science graduate from the Faculty of Computers and Informatics, Zagazig University. I work mostly with AWS, Kubernetes, Terraform, Docker, Argo CD and GitHub Actions, and I enjoy building systems that are automated, reliable and easy to scale. I did a DevOps internship at Banque Misr through Sprints. I also love Robotics and Embedded Systems, and I've built a number of hands-on projects where software meets hardware. I'm always learning and happy to take on a new challenge.</h4>
 
 ###
 
